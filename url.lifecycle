@@ -1127,6 +1127,29 @@
         }
       ],
       "evidence_sha256": "2ff236c67f1ac721ee67604def6eb8a997d0abfeb6fa1cbde84a846fb40d9e4e"
+    },
+    {
+      "slug": "athola-claude-night-market",
+      "entity": "athola/claude-night-market",
+      "canonical_url": "https://skill.kymatalabs.com/p/athola-claude-night-market/",
+      "repository": "https://github.com/athola/claude-night-market",
+      "summary": "Publisher description of athola/claude-night-market: 23 Claude Code plugins: TDD enforcement hooks, git/PR workflows, spec-driven development, code review, project lifecycle, fix-from-error, maintenance automation, context optimization, research, and multi-LLM delegation. 199 skills, 134 commands, 57 agents. The saved 2026-11-28 catalog classified it under Collections.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Collections work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-28T17:05:26.409288+00:00",
+      "reviewed_on": "2026-11-29",
+      "last_successful_source_commit": "2f336abfad60e6079a3f39fad07bf2ee79daeae4",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/athola/claude-night-market/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "dc7b6f1381ea5564b8f93e0f5926938d7362807069a64cab6ea1bac5997065b8",
+          "blob_sha": "9eddbb0a5eebb7cd9899853b8e2c4025476bb4e3"
+        }
+      ],
+      "evidence_sha256": "dc7b6f1381ea5564b8f93e0f5926938d7362807069a64cab6ea1bac5997065b8"
     }
   ],
   "retirements": [],
