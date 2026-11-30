@@ -2,7 +2,7 @@
 
 > The Skill Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-11-29T17:05:13.412487+00:00
+Snapshot collected: 2026-11-30T21:36:03.606369+00:00
 Current catalog records: 280
 
 ## Sources and interpretation
@@ -23,8 +23,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 ## Current catalog sample
 
 - [morluto/rea](https://skill.kymatalabs.com/p/morluto-rea/) — MCP & Tools
-- [NousResearch/hermes-agent](https://skill.kymatalabs.com/p/nousresearch-hermes-agent/) — General Skills
 - [affaan-m/ECC](https://skill.kymatalabs.com/p/affaan-m-ecc/) — MCP & Tools
+- [NousResearch/hermes-agent](https://skill.kymatalabs.com/p/nousresearch-hermes-agent/) — General Skills
 - [DietrichGebert/ponytail](https://skill.kymatalabs.com/p/dietrichgebert-ponytail/) — General Skills
 - [farion1231/cc-switch](https://skill.kymatalabs.com/p/farion1231-cc-switch/) — MCP & Tools
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://skill.kymatalabs.com/p/nextlevelbuilder-ui-ux-pro-max-skill/) — Design & UI
@@ -58,10 +58,10 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [google/elephant-goldfish-model](https://skill.kymatalabs.com/p/google-elephant-goldfish-model/) — Subagents
 - [coreyhaines31/marketingskills](https://skill.kymatalabs.com/p/coreyhaines31-marketingskills/) — Writing & Content
 - [ayghri/i-have-adhd](https://skill.kymatalabs.com/p/ayghri-i-have-adhd/) — General Skills
+- [emilkowalski/skills](https://skill.kymatalabs.com/p/emilkowalski-skills/) — Design & UI
 - [router-for-me/CLIProxyAPI](https://skill.kymatalabs.com/p/router-for-me-cliproxyapi/) — Design & UI
-- [hesreallyhim/awesome-claude-code](https://skill.kymatalabs.com/p/hesreallyhim-awesome-claude-code/) — Collections
 - [Imbad0202/academic-research-skills](https://skill.kymatalabs.com/p/imbad0202-academic-research-skills/) — Quality & Review
-- [VoltAgent/awesome-openclaw-skills](https://skill.kymatalabs.com/p/voltagent-awesome-openclaw-skills/) — Collections
+- [hesreallyhim/awesome-claude-code](https://skill.kymatalabs.com/p/hesreallyhim-awesome-claude-code/) — Collections
 
 ## Unranked inclusion-review references
 
