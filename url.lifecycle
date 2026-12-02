@@ -1150,6 +1150,75 @@
         }
       ],
       "evidence_sha256": "dc7b6f1381ea5564b8f93e0f5926938d7362807069a64cab6ea1bac5997065b8"
+    },
+    {
+      "slug": "agentskills-agentskills",
+      "entity": "agentskills/agentskills",
+      "canonical_url": "https://skill.kymatalabs.com/p/agentskills-agentskills/",
+      "repository": "https://github.com/agentskills/agentskills",
+      "summary": "Publisher description of agentskills/agentskills: Specification and documentation for Agent Skills. The saved 2026-11-30 catalog classified it under Writing & Content.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Writing & Content work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T21:36:03.606369+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "bf040872e7daaa862df3b61e29ec80c87a812caf",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/agentskills/agentskills/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "7ff4a9a612ab21189aa793fd43223bd854280a122ac12ce29f5bea84d5930a1d",
+          "blob_sha": "247e4a18e908d3bf27092f886f25c2515d84ecbc"
+        }
+      ],
+      "evidence_sha256": "7ff4a9a612ab21189aa793fd43223bd854280a122ac12ce29f5bea84d5930a1d"
+    },
+    {
+      "slug": "herdrdev-herdr",
+      "entity": "herdrdev/herdr",
+      "canonical_url": "https://skill.kymatalabs.com/p/herdrdev-herdr/",
+      "repository": "https://github.com/herdrdev/herdr",
+      "summary": "Publisher description of herdrdev/herdr: the runtime your coding agents live on. The saved 2026-11-30 catalog classified it under Subagents.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Subagents work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T21:36:03.606369+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "bf040872e7daaa862df3b61e29ec80c87a812caf",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/herdrdev/herdr/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "9b3943664e3c4cf928c1e317f1de632d9a051e59c4b8b6b0e93f1decc43dbb3d",
+          "blob_sha": "55ea278919613ffcd4840c42f343c5fd2ed1aa02"
+        }
+      ],
+      "evidence_sha256": "9b3943664e3c4cf928c1e317f1de632d9a051e59c4b8b6b0e93f1decc43dbb3d"
+    },
+    {
+      "slug": "ykdojo-claude-code-tips",
+      "entity": "ykdojo/claude-code-tips",
+      "canonical_url": "https://skill.kymatalabs.com/p/ykdojo-claude-code-tips/",
+      "repository": "https://github.com/ykdojo/claude-code-tips",
+      "summary": "Publisher description of ykdojo/claude-code-tips: 45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for everyday dev workflows. The saved 2026-11-30 catalog classified it under Commands & Hooks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Commands & Hooks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T21:36:03.606369+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "bf040872e7daaa862df3b61e29ec80c87a812caf",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ykdojo/claude-code-tips/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "890f99880048168a0ab12d0f52f9d214990422a29c31dc490d85b97b60a58a78",
+          "blob_sha": "51412bb4652559b5ae849dfa80a1e2d2e853c37b"
+        }
+      ],
+      "evidence_sha256": "890f99880048168a0ab12d0f52f9d214990422a29c31dc490d85b97b60a58a78"
     }
   ],
   "retirements": [],
