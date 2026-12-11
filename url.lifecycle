@@ -1267,6 +1267,30 @@
         }
       ],
       "evidence_sha256": "425bb3e45b0aa38349abcc76004c28d2a82c2765ed97bd2b6e121a941ee07781"
+    },
+    {
+      "slug": "hainrixz-cyber-neo",
+      "entity": "Hainrixz/cyber-neo",
+      "canonical_url": "https://skill.kymatalabs.com/p/hainrixz-cyber-neo/",
+      "previous_repository": "https://github.com/Hainrixz/cyber-neo",
+      "repository": "https://github.com/soyenriquerocha/cyber-neo",
+      "summary": "Publisher description of Hainrixz/cyber-neo: Open-source cybersecurity analysis agent for Claude Code. Scans projects for vulnerabilities across all OWASP 2025 Top 10 and CWE Top 25 categories. 11 security domains, 60+ secret patterns, parallel subagent analysis, professional report generation. Built by tododeia.com. The saved 2026-12-09 catalog classified it under Subagents.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Subagents work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves Hainrixz/cyber-neo to soyenriquerocha/cyber-neo. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-09T23:37:53.678091+00:00",
+      "reviewed_on": "2026-12-11",
+      "last_successful_source_commit": "c5756cfbbe4b4376640ea2f9d7f96b9e7b271e2b",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-11 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/soyenriquerocha/cyber-neo/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "32b8abc00b6deaf39a5cd79c03a4ca37d916a5b793d192b040becb3cefbc0b46",
+          "blob_sha": "5a780d4d5cf9511392506a8acd1f41259301c96b"
+        }
+      ],
+      "evidence_sha256": "32b8abc00b6deaf39a5cd79c03a4ca37d916a5b793d192b040becb3cefbc0b46"
     }
   ],
   "retirements": [],
