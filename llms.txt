@@ -2,8 +2,8 @@
 
 > The Skill Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-11T01:49:49.466242+00:00
-Current catalog records: 281
+Snapshot collected: 2026-12-12T01:46:28.916970+00:00
+Current catalog records: 282
 
 ## Sources and interpretation
 
@@ -43,23 +43,23 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [addyosmani/agent-skills](https://skill.kymatalabs.com/p/addyosmani-agent-skills/) — General Skills
 - [Panniantong/Agent-Reach](https://skill.kymatalabs.com/p/panniantong-agent-reach/) — MCP & Tools
 - [heygen-com/hyperframes](https://skill.kymatalabs.com/p/heygen-com-hyperframes/) — MCP & Tools
-- [Egonex-AI/Understand-Anything](https://skill.kymatalabs.com/p/egonex-ai-understand-anything/) — Memory & Context
 - [pingdotgg/t3code](https://skill.kymatalabs.com/p/pingdotgg-t3code/) — Subagents
 - [cheaper-inference/OmniRoute](https://skill.kymatalabs.com/p/cheaper-inference-omniroute/) — MCP & Tools
 - [rtk-ai/rtk](https://skill.kymatalabs.com/p/rtk-ai-rtk/) — General Skills
 - [career-ops-hq/career-ops](https://skill.kymatalabs.com/p/career-ops-hq-career-ops/) — General Skills
 - [OpenMontageInc/OpenMontage](https://skill.kymatalabs.com/p/openmontageinc-openmontage/) — Design & UI
+- [Egonex-AI/Understand-Anything](https://skill.kymatalabs.com/p/egonex-ai-understand-anything/) — Memory & Context
 - [cloudflare/security-audit-skill](https://skill.kymatalabs.com/p/cloudflare-security-audit-skill/) — Quality & Review
 - [ruvnet/ruflo](https://skill.kymatalabs.com/p/ruvnet-ruflo/) — MCP & Tools
 - [mvanhorn/last30days-skill](https://skill.kymatalabs.com/p/mvanhorn-last30days-skill/) — General Skills
 - [headroomlabs-ai/headroom](https://skill.kymatalabs.com/p/headroomlabs-ai-headroom/) — MCP & Tools
 - [cathrynlavery/diagram-design](https://skill.kymatalabs.com/p/cathrynlavery-diagram-design/) — Design & UI
-- [ai-job-search-dev/ai-job-search](https://skill.kymatalabs.com/p/ai-job-search-dev-ai-job-search/) — Design & UI
 - [asgeirtj/system_prompts_leaks](https://skill.kymatalabs.com/p/asgeirtj-system-prompts-leaks/) — General Skills
 - [code-yeongyu/oh-my-openagent](https://skill.kymatalabs.com/p/code-yeongyu-oh-my-openagent/) — Subagents
 - [shanraisshan/claude-code-best-practice](https://skill.kymatalabs.com/p/shanraisshan-claude-code-best-practice/) — Commands & Hooks
-- [coreyhaines31/marketingskills](https://skill.kymatalabs.com/p/coreyhaines31-marketingskills/) — Writing & Content
+- [ai-job-search-dev/ai-job-search](https://skill.kymatalabs.com/p/ai-job-search-dev-ai-job-search/) — Design & UI
 - [ayghri/i-have-adhd](https://skill.kymatalabs.com/p/ayghri-i-have-adhd/) — General Skills
+- [coreyhaines31/marketingskills](https://skill.kymatalabs.com/p/coreyhaines31-marketingskills/) — Writing & Content
 - [emilkowalski/skills](https://skill.kymatalabs.com/p/emilkowalski-skills/) — Design & UI
 - [router-for-me/CLIProxyAPI](https://skill.kymatalabs.com/p/router-for-me-cliproxyapi/) — Design & UI
 

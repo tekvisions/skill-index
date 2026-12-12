@@ -1291,6 +1291,29 @@
         }
       ],
       "evidence_sha256": "32b8abc00b6deaf39a5cd79c03a4ca37d916a5b793d192b040becb3cefbc0b46"
+    },
+    {
+      "slug": "derekyrc-mini-claude-code",
+      "entity": "DerekYRC/mini-claude-code",
+      "canonical_url": "https://skill.kymatalabs.com/p/derekyrc-mini-claude-code/",
+      "repository": "https://github.com/DerekYRC/mini-claude-code",
+      "summary": "Publisher description of DerekYRC/mini-claude-code: mini-claude-code: a simplified Java Claude Code agent distilling core Agent Harness mechanisms. Features: Agent Loop, tools, permission control, Hooks, Todo, Subagent, Skill Loading, context compression, memory, tasks, background tasks, scheduling, multi-agent collaboration, team protocol, autonomous claiming, MCP Plugin. The saved 2026-12-11 catalog classified it under MCP & Tools.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for MCP & Tools work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T01:49:49.466242+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "c2141264bdf30189880da80f9d6d79996f0fcf38",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/DerekYRC/mini-claude-code/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "7e7190cb2d603004b73d03d2332c1ae3ed0e9285c4b12c516181a56b49a38d25",
+          "blob_sha": "9c6dc21582ef6b1a722890f25d61927f1d9bf03b"
+        }
+      ],
+      "evidence_sha256": "7e7190cb2d603004b73d03d2332c1ae3ed0e9285c4b12c516181a56b49a38d25"
     }
   ],
   "retirements": [],
