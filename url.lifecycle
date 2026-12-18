@@ -1454,6 +1454,29 @@
         }
       ],
       "evidence_sha256": "58084de306bae394ffd2976fb0b8e67e0d8cbef3255b1b6c91c2c41adaecdc0c"
+    },
+    {
+      "slug": "zubair-trabzada-geo-seo-claude",
+      "entity": "zubair-trabzada/geo-seo-claude",
+      "canonical_url": "https://skill.kymatalabs.com/p/zubair-trabzada-geo-seo-claude/",
+      "repository": "https://github.com/zubair-trabzada/geo-seo-claude",
+      "summary": "Publisher description of zubair-trabzada/geo-seo-claude: GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website, citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports. If you want learn how to sell this to real businesses, check out the skool community. The saved 2026-12-17 catalog classified it under Writing & Content.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Writing & Content work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-17T15:17:14.869368+00:00",
+      "reviewed_on": "2026-12-18",
+      "last_successful_source_commit": "217ac691090b021bf01c27cdb8e7d984fa365225",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-18 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/zubair-trabzada/geo-seo-claude/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "6ee85c5466a3c4d5b5573f5055de275e5a0a5ca6298332b393942cd60930f687",
+          "blob_sha": "22ca0b035622b6606d4b33879daa5519249bfec5"
+        }
+      ],
+      "evidence_sha256": "6ee85c5466a3c4d5b5573f5055de275e5a0a5ca6298332b393942cd60930f687"
     }
   ],
   "retirements": [],
