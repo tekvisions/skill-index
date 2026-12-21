@@ -2,8 +2,8 @@
 
 > The Skill Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-20T14:44:02.424361+00:00
-Current catalog records: 280
+Snapshot collected: 2026-12-21T18:06:14.373109+00:00
+Current catalog records: 279
 
 ## Sources and interpretation
 
@@ -37,13 +37,13 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [addyosmani/agent-skills](https://skill.kymatalabs.com/p/addyosmani-agent-skills/) — General Skills
 - [thedotmack/claude-mem](https://skill.kymatalabs.com/p/thedotmack-claude-mem/) — Memory & Context
 - [paperclipai/paperclip](https://skill.kymatalabs.com/p/paperclipai-paperclip/) — MCP & Tools
+- [Panniantong/Agent-Reach](https://skill.kymatalabs.com/p/panniantong-agent-reach/) — MCP & Tools
 - [nexu-io/open-design](https://skill.kymatalabs.com/p/nexu-io-open-design/) — Design & UI
 - [tt-a1i/archify](https://skill.kymatalabs.com/p/tt-a1i-archify/) — Design & UI
 - [heygen-com/hyperframes](https://skill.kymatalabs.com/p/heygen-com-hyperframes/) — MCP & Tools
-- [ruvnet/RuView](https://skill.kymatalabs.com/p/ruvnet-ruview/) — MCP & Tools
-- [JuliusBrussee/caveman](https://skill.kymatalabs.com/p/juliusbrussee-caveman/) — General Skills
-- [Panniantong/Agent-Reach](https://skill.kymatalabs.com/p/panniantong-agent-reach/) — MCP & Tools
 - [pingdotgg/t3code](https://skill.kymatalabs.com/p/pingdotgg-t3code/) — Subagents
+- [JuliusBrussee/caveman](https://skill.kymatalabs.com/p/juliusbrussee-caveman/) — General Skills
+- [ruvnet/RuView](https://skill.kymatalabs.com/p/ruvnet-ruview/) — MCP & Tools
 - [KnowifyLab/Understand-Anything](https://skill.kymatalabs.com/p/knowifylab-understand-anything/) — Memory & Context
 - [cheaper-inference/OmniRoute](https://skill.kymatalabs.com/p/cheaper-inference-omniroute/) — MCP & Tools
 - [career-ops-hq/career-ops](https://skill.kymatalabs.com/p/career-ops-hq-career-ops/) — MCP & Tools
@@ -61,7 +61,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [coreyhaines31/marketingskills](https://skill.kymatalabs.com/p/coreyhaines31-marketingskills/) — Writing & Content
 - [emilkowalski/skills](https://skill.kymatalabs.com/p/emilkowalski-skills/) — Design & UI
 - [Imbad0202/academic-research-skills](https://skill.kymatalabs.com/p/imbad0202-academic-research-skills/) — Quality & Review
-- [router-for-me/CLIProxyAPI](https://skill.kymatalabs.com/p/router-for-me-cliproxyapi/) — Design & UI
+- [K-Dense-AI/scientific-agent-skills](https://skill.kymatalabs.com/p/k-dense-ai-scientific-agent-skills/) — General Skills
 
 ## Unranked inclusion-review references
 

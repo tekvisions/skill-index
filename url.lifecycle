@@ -1477,6 +1477,53 @@
         }
       ],
       "evidence_sha256": "6ee85c5466a3c4d5b5573f5055de275e5a0a5ca6298332b393942cd60930f687"
+    },
+    {
+      "slug": "cjsimon2-divi5-toolkit",
+      "entity": "cjsimon2/Divi5-ToolKit",
+      "canonical_url": "https://skill.kymatalabs.com/p/cjsimon2-divi5-toolkit/",
+      "repository": "https://github.com/cjsimon2/Divi5-ToolKit",
+      "summary": "Publisher description of cjsimon2/Divi5-ToolKit: Claude Code plugin for Divi 5 development (current: Divi 5.13). Slash commands and agents for selector lookup, CSS generation and validation, page-section scaffolding, project CSS audits, responsive, accessibility and Core Web Vitals checks, error diagnosis, and a self-refreshing Divi knowledge base. The saved 2026-12-20 catalog classified it under Commands & Hooks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Commands & Hooks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-20T14:44:02.424361+00:00",
+      "reviewed_on": "2026-12-21",
+      "last_successful_source_commit": "893eae8294f8291682ecfd6782176365de6d99d2",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-21 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/cjsimon2/Divi5-ToolKit/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "8dd3e468dd70a9973ef104ae2511591add6901f50417868b5cedf1c29e6ce02f",
+          "blob_sha": "2be39540a24a84594b8da1bc6e0513080193623f"
+        }
+      ],
+      "evidence_sha256": "8dd3e468dd70a9973ef104ae2511591add6901f50417868b5cedf1c29e6ce02f"
+    },
+    {
+      "slug": "zenstory-ai-oh-story-claudecode",
+      "entity": "zenstory-ai/oh-story-claudecode",
+      "canonical_url": "https://skill.kymatalabs.com/p/zenstory-ai-oh-story-claudecode/",
+      "previous_repository": "https://github.com/zenstory-ai/oh-story-claudecode",
+      "repository": "https://github.com/zenstory-ai/oh-story",
+      "summary": "The saved 2026-12-20 catalog classified zenstory-ai/oh-story-claudecode under Writing & Content; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Writing & Content work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves zenstory-ai/oh-story-claudecode to zenstory-ai/oh-story. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-20T14:44:02.424361+00:00",
+      "reviewed_on": "2026-12-21",
+      "last_successful_source_commit": "893eae8294f8291682ecfd6782176365de6d99d2",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-21 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/zenstory-ai/oh-story/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e8ea42b2f0c623453a960024f11ee12ab437b7d19207da4719ba95f72a5241ef",
+          "blob_sha": "af328061407183a1028e065bb2eb01ad5655e503"
+        }
+      ],
+      "evidence_sha256": "e8ea42b2f0c623453a960024f11ee12ab437b7d19207da4719ba95f72a5241ef"
     }
   ],
   "retirements": [],
