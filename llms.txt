@@ -2,8 +2,8 @@
 
 > The Skill Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-21T18:06:14.373109+00:00
-Current catalog records: 279
+Snapshot collected: 2026-12-22T16:03:06.927308+00:00
+Current catalog records: 278
 
 ## Sources and interpretation
 
@@ -25,9 +25,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [morluto/rea](https://skill.kymatalabs.com/p/morluto-rea/) — MCP & Tools
 - [affaan-m/ECC](https://skill.kymatalabs.com/p/affaan-m-ecc/) — MCP & Tools
 - [NousResearch/hermes-agent](https://skill.kymatalabs.com/p/nousresearch-hermes-agent/) — General Skills
-- [anthropics/skills](https://skill.kymatalabs.com/p/anthropics-skills/) — General Skills
 - [stablyai/orca](https://skill.kymatalabs.com/p/stablyai-orca/) — Subagents
 - [DietrichGebert/ponytail](https://skill.kymatalabs.com/p/dietrichgebert-ponytail/) — General Skills
+- [anthropics/skills](https://skill.kymatalabs.com/p/anthropics-skills/) — General Skills
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://skill.kymatalabs.com/p/nextlevelbuilder-ui-ux-pro-max-skill/) — Design & UI
 - [Graphify-Labs/graphify](https://skill.kymatalabs.com/p/graphify-labs-graphify/) — MCP & Tools
 - [farion1231/cc-switch](https://skill.kymatalabs.com/p/farion1231-cc-switch/) — MCP & Tools
@@ -38,12 +38,12 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [thedotmack/claude-mem](https://skill.kymatalabs.com/p/thedotmack-claude-mem/) — Memory & Context
 - [paperclipai/paperclip](https://skill.kymatalabs.com/p/paperclipai-paperclip/) — MCP & Tools
 - [Panniantong/Agent-Reach](https://skill.kymatalabs.com/p/panniantong-agent-reach/) — MCP & Tools
-- [nexu-io/open-design](https://skill.kymatalabs.com/p/nexu-io-open-design/) — Design & UI
 - [tt-a1i/archify](https://skill.kymatalabs.com/p/tt-a1i-archify/) — Design & UI
+- [nexu-io/open-design](https://skill.kymatalabs.com/p/nexu-io-open-design/) — Design & UI
 - [heygen-com/hyperframes](https://skill.kymatalabs.com/p/heygen-com-hyperframes/) — MCP & Tools
+- [ruvnet/RuView](https://skill.kymatalabs.com/p/ruvnet-ruview/) — MCP & Tools
 - [pingdotgg/t3code](https://skill.kymatalabs.com/p/pingdotgg-t3code/) — Subagents
 - [JuliusBrussee/caveman](https://skill.kymatalabs.com/p/juliusbrussee-caveman/) — General Skills
-- [ruvnet/RuView](https://skill.kymatalabs.com/p/ruvnet-ruview/) — MCP & Tools
 - [KnowifyLab/Understand-Anything](https://skill.kymatalabs.com/p/knowifylab-understand-anything/) — Memory & Context
 - [cheaper-inference/OmniRoute](https://skill.kymatalabs.com/p/cheaper-inference-omniroute/) — MCP & Tools
 - [career-ops-hq/career-ops](https://skill.kymatalabs.com/p/career-ops-hq-career-ops/) — MCP & Tools
@@ -55,8 +55,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [blader/humanizer](https://skill.kymatalabs.com/p/blader-humanizer/) — Writing & Content
 - [headroomlabs-ai/headroom](https://skill.kymatalabs.com/p/headroomlabs-ai-headroom/) — MCP & Tools
 - [ai-job-search-dev/ai-job-search](https://skill.kymatalabs.com/p/ai-job-search-dev-ai-job-search/) — Design & UI
-- [asgeirtj/system_prompts_leaks](https://skill.kymatalabs.com/p/asgeirtj-system-prompts-leaks/) — General Skills
 - [shanraisshan/claude-code-best-practice](https://skill.kymatalabs.com/p/shanraisshan-claude-code-best-practice/) — Commands & Hooks
+- [asgeirtj/system_prompts_leaks](https://skill.kymatalabs.com/p/asgeirtj-system-prompts-leaks/) — General Skills
 - [code-yeongyu/oh-my-openagent](https://skill.kymatalabs.com/p/code-yeongyu-oh-my-openagent/) — Subagents
 - [coreyhaines31/marketingskills](https://skill.kymatalabs.com/p/coreyhaines31-marketingskills/) — Writing & Content
 - [emilkowalski/skills](https://skill.kymatalabs.com/p/emilkowalski-skills/) — Design & UI
