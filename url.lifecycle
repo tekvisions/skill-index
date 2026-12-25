@@ -1593,6 +1593,52 @@
         }
       ],
       "evidence_sha256": "eca042d750662702f306b7196c30496bf4c0c7d766b2766cea836d2c8a483336"
+    },
+    {
+      "slug": "juneyaooo-gpt-image2-ppt-skills",
+      "entity": "JuneYaooo/gpt-image2-ppt-skills",
+      "canonical_url": "https://skill.kymatalabs.com/p/juneyaooo-gpt-image2-ppt-skills/",
+      "repository": "https://github.com/JuneYaooo/gpt-image2-ppt-skills",
+      "summary": "The saved 2026-12-24 catalog classified JuneYaooo/gpt-image2-ppt-skills under Writing & Content; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Writing & Content work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-24T15:50:55.426381+00:00",
+      "reviewed_on": "2026-12-25",
+      "last_successful_source_commit": "9df9cfbdacd50ae8d884a2c8f8cb35faddcc137a",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-25 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/JuneYaooo/gpt-image2-ppt-skills/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "2f0f29a48352e6ea3c6d30298e5d18bdc2d31613e0e6652fadb2e05851a908f1",
+          "blob_sha": "aff262f581194f710df38c5c8a2b9f06321d131a"
+        }
+      ],
+      "evidence_sha256": "2f0f29a48352e6ea3c6d30298e5d18bdc2d31613e0e6652fadb2e05851a908f1"
+    },
+    {
+      "slug": "phuryn-pm-skills",
+      "entity": "phuryn/pm-skills",
+      "canonical_url": "https://skill.kymatalabs.com/p/phuryn-pm-skills/",
+      "repository": "https://github.com/phuryn/pm-skills",
+      "summary": "Publisher description of phuryn/pm-skills: PM Skills Marketplace: 100+ agentic skills, commands, and plugins, from discovery to strategy, execution, launch, and growth. The saved 2026-12-24 catalog classified it under General Skills.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for General Skills work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-24T15:50:55.426381+00:00",
+      "reviewed_on": "2026-12-25",
+      "last_successful_source_commit": "9df9cfbdacd50ae8d884a2c8f8cb35faddcc137a",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-25 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/phuryn/pm-skills/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "cd430e39e903b37250766787ad4f998c3154497c6afdb64239d9e81201ec2fec",
+          "blob_sha": "f0d0d5156d6f85d28290a9a57951a98686e84f80"
+        }
+      ],
+      "evidence_sha256": "cd430e39e903b37250766787ad4f998c3154497c6afdb64239d9e81201ec2fec"
     }
   ],
   "retirements": [],
