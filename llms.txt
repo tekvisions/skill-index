@@ -2,7 +2,7 @@
 
 > The Skill Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-25T15:54:55.502629+00:00
+Snapshot collected: 2026-12-26T15:05:13.339798+00:00
 Current catalog records: 276
 
 ## Sources and interpretation
@@ -27,18 +27,18 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [NousResearch/hermes-agent](https://skill.kymatalabs.com/p/nousresearch-hermes-agent/) — General Skills
 - [stablyai/orca](https://skill.kymatalabs.com/p/stablyai-orca/) — Subagents
 - [anthropics/skills](https://skill.kymatalabs.com/p/anthropics-skills/) — General Skills
-- [DietrichGebert/ponytail](https://skill.kymatalabs.com/p/dietrichgebert-ponytail/) — General Skills
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://skill.kymatalabs.com/p/nextlevelbuilder-ui-ux-pro-max-skill/) — Design & UI
 - [Graphify-Labs/graphify](https://skill.kymatalabs.com/p/graphify-labs-graphify/) — MCP & Tools
 - [farion1231/cc-switch](https://skill.kymatalabs.com/p/farion1231-cc-switch/) — MCP & Tools
 - [garrytan/gstack](https://skill.kymatalabs.com/p/garrytan-gstack/) — Quality & Review
+- [DietrichGebert/ponytail](https://skill.kymatalabs.com/p/dietrichgebert-ponytail/) — General Skills
 - [Leonxlnx/taste-skill](https://skill.kymatalabs.com/p/leonxlnx-taste-skill/) — Design & UI
 - [pbakaus/impeccable](https://skill.kymatalabs.com/p/pbakaus-impeccable/) — Design & UI
 - [JuliusBrussee/caveman](https://skill.kymatalabs.com/p/juliusbrussee-caveman/) — General Skills
 - [addyosmani/agent-skills](https://skill.kymatalabs.com/p/addyosmani-agent-skills/) — General Skills
 - [paperclipai/paperclip](https://skill.kymatalabs.com/p/paperclipai-paperclip/) — MCP & Tools
-- [thedotmack/claude-mem](https://skill.kymatalabs.com/p/thedotmack-claude-mem/) — Memory & Context
 - [Panniantong/Agent-Reach](https://skill.kymatalabs.com/p/panniantong-agent-reach/) — MCP & Tools
+- [thedotmack/claude-mem](https://skill.kymatalabs.com/p/thedotmack-claude-mem/) — Memory & Context
 - [tt-a1i/archify](https://skill.kymatalabs.com/p/tt-a1i-archify/) — Design & UI
 - [heygen-com/hyperframes](https://skill.kymatalabs.com/p/heygen-com-hyperframes/) — MCP & Tools
 - [nexu-io/open-design](https://skill.kymatalabs.com/p/nexu-io-open-design/) — Design & UI
@@ -59,8 +59,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [code-yeongyu/oh-my-openagent](https://skill.kymatalabs.com/p/code-yeongyu-oh-my-openagent/) — Subagents
 - [cloudflare/security-audit-skill](https://skill.kymatalabs.com/p/cloudflare-security-audit-skill/) — Quality & Review
 - [coreyhaines31/marketingskills](https://skill.kymatalabs.com/p/coreyhaines31-marketingskills/) — Writing & Content
+- [emilkowalski/skills](https://skill.kymatalabs.com/p/emilkowalski-skills/) — Design & UI
 - [Imbad0202/academic-research-skills](https://skill.kymatalabs.com/p/imbad0202-academic-research-skills/) — Quality & Review
-- [router-for-me/CLIProxyAPI](https://skill.kymatalabs.com/p/router-for-me-cliproxyapi/) — Design & UI
 - [alibaba/open-code-review](https://skill.kymatalabs.com/p/alibaba-open-code-review/) — Design & UI
 
 ## Unranked inclusion-review references
