@@ -2,7 +2,7 @@
 
 > The Skill Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-27T15:32:39.210409+00:00
+Snapshot collected: 2026-12-28T19:19:42.677569+00:00
 Current catalog records: 277
 
 ## Sources and interpretation
@@ -34,16 +34,16 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [DietrichGebert/ponytail](https://skill.kymatalabs.com/p/dietrichgebert-ponytail/) — General Skills
 - [Leonxlnx/taste-skill](https://skill.kymatalabs.com/p/leonxlnx-taste-skill/) — Design & UI
 - [pbakaus/impeccable](https://skill.kymatalabs.com/p/pbakaus-impeccable/) — Design & UI
-- [addyosmani/agent-skills](https://skill.kymatalabs.com/p/addyosmani-agent-skills/) — General Skills
+- [JuliusBrussee/caveman](https://skill.kymatalabs.com/p/juliusbrussee-caveman/) — General Skills
 - [Panniantong/Agent-Reach](https://skill.kymatalabs.com/p/panniantong-agent-reach/) — MCP & Tools
 - [paperclipai/paperclip](https://skill.kymatalabs.com/p/paperclipai-paperclip/) — MCP & Tools
 - [thedotmack/claude-mem](https://skill.kymatalabs.com/p/thedotmack-claude-mem/) — Memory & Context
 - [heygen-com/hyperframes](https://skill.kymatalabs.com/p/heygen-com-hyperframes/) — MCP & Tools
-- [tt-a1i/archify](https://skill.kymatalabs.com/p/tt-a1i-archify/) — Design & UI
 - [pingdotgg/t3code](https://skill.kymatalabs.com/p/pingdotgg-t3code/) — Subagents
+- [tt-a1i/archify](https://skill.kymatalabs.com/p/tt-a1i-archify/) — Design & UI
 - [nexu-io/open-design](https://skill.kymatalabs.com/p/nexu-io-open-design/) — Design & UI
 - [ruvnet/RuView](https://skill.kymatalabs.com/p/ruvnet-ruview/) — MCP & Tools
-- [JuliusBrussee/caveman](https://skill.kymatalabs.com/p/juliusbrussee-caveman/) — General Skills
+- [addyosmani/agent-skills](https://skill.kymatalabs.com/p/addyosmani-agent-skills/) — General Skills
 - [KnowifyLab/Understand-Anything](https://skill.kymatalabs.com/p/knowifylab-understand-anything/) — Memory & Context
 - [cheaper-inference/OmniRoute](https://skill.kymatalabs.com/p/cheaper-inference-omniroute/) — MCP & Tools
 - [rtk-ai/rtk](https://skill.kymatalabs.com/p/rtk-ai-rtk/) — General Skills
@@ -57,11 +57,11 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [shanraisshan/claude-code-best-practice](https://skill.kymatalabs.com/p/shanraisshan-claude-code-best-practice/) — Commands & Hooks
 - [asgeirtj/system_prompts_leaks](https://skill.kymatalabs.com/p/asgeirtj-system-prompts-leaks/) — General Skills
 - [code-yeongyu/oh-my-openagent](https://skill.kymatalabs.com/p/code-yeongyu-oh-my-openagent/) — Subagents
-- [emilkowalski/skills](https://skill.kymatalabs.com/p/emilkowalski-skills/) — Design & UI
 - [cloudflare/security-audit-skill](https://skill.kymatalabs.com/p/cloudflare-security-audit-skill/) — Quality & Review
 - [coreyhaines31/marketingskills](https://skill.kymatalabs.com/p/coreyhaines31-marketingskills/) — Writing & Content
+- [emilkowalski/skills](https://skill.kymatalabs.com/p/emilkowalski-skills/) — Design & UI
 - [alibaba/open-code-review](https://skill.kymatalabs.com/p/alibaba-open-code-review/) — Design & UI
-- [Imbad0202/academic-research-skills](https://skill.kymatalabs.com/p/imbad0202-academic-research-skills/) — Quality & Review
+- [K-Dense-AI/scientific-agent-skills](https://skill.kymatalabs.com/p/k-dense-ai-scientific-agent-skills/) — General Skills
 
 ## Unranked inclusion-review references
 
