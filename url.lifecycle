@@ -1708,6 +1708,29 @@
         }
       ],
       "evidence_sha256": "4bd6ea4fe4796dfd972af2bba71bdd57ea19c0b45b3cfb92e75de08bcf79cc5e"
+    },
+    {
+      "slug": "zxdxjtu-claudecode-rule2hook",
+      "entity": "zxdxjtu/claudecode-rule2hook",
+      "canonical_url": "https://skill.kymatalabs.com/p/zxdxjtu-claudecode-rule2hook/",
+      "repository": "https://github.com/zxdxjtu/claudecode-rule2hook",
+      "summary": "Publisher description of zxdxjtu/claudecode-rule2hook: Transform natural language project rules into Claude Code automation hooks - Write rules in plain English and let Claude automatically generate powerful hooks for code formatting, testing, validation and more. The saved 2026-12-30 catalog classified it under Commands & Hooks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Commands & Hooks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-30T16:24:50.992286+00:00",
+      "reviewed_on": "2026-12-31",
+      "last_successful_source_commit": "ad9b2411a0f928ad35d6e17e7118cded85e5f24a",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-31 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/zxdxjtu/claudecode-rule2hook/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "dae99b6dbdfa21f4bc442d73a34e23acaa0b3791fbfd6ff665567f152f94d482",
+          "blob_sha": "a41bcbbcc993fb79531b39279c6dba4c0fde1f8a"
+        }
+      ],
+      "evidence_sha256": "dae99b6dbdfa21f4bc442d73a34e23acaa0b3791fbfd6ff665567f152f94d482"
     }
   ],
   "retirements": [],
